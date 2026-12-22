@@ -48,14 +48,14 @@ callouts:
 # เมนูเสริมมุมขวาบน
 aux_links:
   "ดู Repository":
-    - "https://github.com/IT2027/markdown-showcase"
+    - "https://github.com/natthathida168/MD01"
 aux_links_new_tab: true
 
 # ตั้งค่าลิงก์ Edit this page
 last_edit_timestamp: false
 gh_edit_link: true
 gh_edit_link_text: "แก้ไขหน้านี้บน GitHub"
-gh_edit_repository: "https://github.com/IT2027/markdown-showcase"
+gh_edit_repository: "https://github.com/natthathida168/MD01"
 gh_edit_branch: main
 gh_edit_view_mode: edit
 
